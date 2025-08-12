@@ -1,0 +1,1 @@
+assets are taken from here https://github.com/samuelcust/flappy-bird-assets 
